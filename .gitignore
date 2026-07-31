@@ -1,0 +1,11 @@
+# build output
+bin/
+qrtools
+
+# ảnh QR sinh ra khi chạy thử ở thư mục gốc
+/qr.png
+/qr.jpg
+/qr.jpeg
+
+# macOS
+.DS_Store
